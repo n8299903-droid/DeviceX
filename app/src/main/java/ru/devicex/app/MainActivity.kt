@@ -64,7 +64,7 @@ private fun DeviceXApp() {
         containerColor = Bg,
         bottomBar = {
             NavigationBar(containerColor = Panel, contentColor = Color.White) {
-                val icons = listOf(Icons.Default.Dashboard, Icons.Default.BatteryFull, Icons.Default.Storage, Icons.Default.Memory, Icons.Default.FolderSearch)
+                val icons = listOf(Icons.Default.Dashboard, Icons.Default.BatteryFull, Icons.Default.Storage, Icons.Default.Memory, Icons.Default.FolderOpen)
                 titles.forEachIndexed { index, title ->
                     NavigationBarItem(
                         selected = page == index,
